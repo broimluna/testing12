@@ -27,7 +27,7 @@ app.use((req,res,next)=>{
 
 // CORS (broader while debugging)
 app.use((req,res,next)=>{
-    res.header('Access-Control-Allow-Origin','http://localhost');
+    res.header('Access-Control-Allow-Origin','https://broimluna.github.io');
     res.header('Access-Control-Allow-Headers','Content-Type');
     res.header('Access-Control-Allow-Methods','GET,POST,OPTIONS');
     if (req.method === 'OPTIONS') return res.sendStatus(200);
@@ -154,4 +154,5 @@ server.listen(PORT, '0.0.0.0', () => {
     console.log(`[server] listening on http://localhost:${PORT}`);
 }).on('error', (e) => {
     console.error('[server] listen error', e);
+
 });
